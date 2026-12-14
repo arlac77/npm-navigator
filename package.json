@@ -40,10 +40,10 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@semantic-release/commit-analyzer": "^13.0.1",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/github": "^12.0.11",
-    "@semantic-release/release-notes-generator": "^14.1.1",
+    "@semantic-release/commit-analyzer": "^14.0.0",
+    "@semantic-release/exec": "^8.0.0",
+    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/release-notes-generator": "^15.0.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "npm-pkgbuild": "^22.3.21",
     "playwright": "^1.65.2",
@@ -51,7 +51,7 @@
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0",
     "svelte": "^5.60.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.3"
   },
   "optionalDependencies": {
     "mf-hosting-frontend": "^4.1.1"
